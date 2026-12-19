@@ -1,0 +1,14 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+h1 {
+    color: rgb(140, 140, 218);
+}
+button {
+    padding: 10px 20px;
+    background-color: rgb(56, 231, 115);
+    color: aliceblue;
+    border: none;
+    cursor: pointer;
+}
